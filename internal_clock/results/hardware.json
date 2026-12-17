@@ -1,0 +1,141 @@
+{
+  "python": "3.10.16",
+  "numpy": "1.23.5",
+  "pytorch": "2.6.0+cu126",
+  "cuda": "12.6",
+  "steps": {
+    "first-generate": {
+      "model": "NVIDIA L20X",
+      "samples_per_gpu": 13,
+      "duration_between_samples_s": 60.052,
+      "start": "2026-12-17 21:12:34.710000",
+      "end": "2026-12-17 21:13:34.762000",
+      "peak_memory_MiB": 18051,
+      "peak_utilization_percent": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "mean_utilization_percent": 69.51923076923077
+    },
+    "generate": {
+      "model": "NVIDIA L20X",
+      "samples_per_gpu": 61,
+      "duration_between_samples_s": 300.34,
+      "start": "2026-12-17 21:14:03.756000",
+      "end": "2026-12-17 21:19:04.096000",
+      "peak_memory_MiB": 70277,
+      "peak_utilization_percent": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "mean_utilization_percent": 95.77254098360656
+    },
+    "rotor": {
+      "model": "NVIDIA L20X",
+      "samples_per_gpu": 5,
+      "duration_between_samples_s": 20.158,
+      "start": "2026-12-17 21:18:03.409000",
+      "end": "2026-12-17 21:18:23.567000",
+      "peak_memory_MiB": 19515,
+      "peak_utilization_percent": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "mean_utilization_percent": 99.975
+    },
+    "replay": {
+      "model": "NVIDIA L20X",
+      "samples_per_gpu": 16,
+      "duration_between_samples_s": 75.237,
+      "start": "2026-12-17 21:19:16.922000",
+      "end": "2026-12-17 21:20:32.159000",
+      "peak_memory_MiB": 72421,
+      "peak_utilization_percent": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "mean_utilization_percent": 68.40625
+    },
+    "energy": {
+      "model": "NVIDIA L20X",
+      "samples_per_gpu": 2,
+      "duration_between_samples_s": 5.146,
+      "start": "2026-12-17 21:19:02.935000",
+      "end": "2026-12-17 21:19:08.081000",
+      "peak_memory_MiB": 18031,
+      "peak_utilization_percent": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        99,
+        100
+      ],
+      "mean_utilization_percent": 50.1875
+    },
+    "winding": {
+      "model": "NVIDIA L20X",
+      "samples_per_gpu": 3,
+      "duration_between_samples_s": 10.081,
+      "start": "2026-12-17 21:19:46.643000",
+      "end": "2026-12-17 21:19:56.724000",
+      "peak_memory_MiB": 73863,
+      "peak_utilization_percent": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "mean_utilization_percent": 99.95833333333333
+    },
+    "replication": {
+      "model": "NVIDIA L20X",
+      "samples_per_gpu": 21,
+      "duration_between_samples_s": 100.066,
+      "start": "2026-12-17 21:21:59.203000",
+      "end": "2026-12-17 21:23:39.269000",
+      "peak_memory_MiB": 104753,
+      "peak_utilization_percent": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "mean_utilization_percent": 84.16666666666667
+    }
+  }
+}

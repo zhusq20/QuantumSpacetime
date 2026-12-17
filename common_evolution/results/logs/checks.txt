@@ -1,0 +1,2 @@
+BFS and independent full-size hole checks passed.
+Independent 30-spin check, relative L2 on one million amplitudes: 5.878844022332557e-14

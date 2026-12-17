@@ -1,0 +1,1087 @@
+{
+  "all": {
+    "full": {
+      "exact_order": 755,
+      "exact_graph": 800,
+      "joint": 755,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9950806451612904,
+      "fraction_correct_pairs": 0.999672379032258,
+      "med_relative_J_error": 0.009360443141563687,
+      "med_angle_error": 5.5151256540153515e-05
+    },
+    "one": {
+      "exact_order": 406,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.00022504456327985742,
+      "fraction_correct_links": 0.9344758064516128,
+      "fraction_correct_pairs": 0.9919833669354838,
+      "med_relative_J_error": 1.0,
+      "med_angle_error": 0.0004539247759195175
+    },
+    "eight": {
+      "exact_order": 659,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.7305004100717797,
+      "fraction_correct_links": 0.9821370967741936,
+      "fraction_correct_pairs": 0.9985735887096774,
+      "med_relative_J_error": 0.6601670206077352,
+      "med_angle_error": 0.00016818223910253227
+    },
+    "32": {
+      "exact_order": 737,
+      "exact_graph": 800,
+      "joint": 737,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9927822580645161,
+      "fraction_correct_pairs": 0.9995211693548387,
+      "med_relative_J_error": 0.017627225359683425,
+      "med_angle_error": 7.608468510836297e-05
+    },
+    "shots1000": {
+      "exact_order": 464,
+      "exact_graph": 800,
+      "joint": 464,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9483064516129032,
+      "fraction_correct_pairs": 0.9945766129032259,
+      "med_relative_J_error": 0.02968350910956908,
+      "med_angle_error": 0.0001881919987105074
+    },
+    "shots100": {
+      "exact_order": 37,
+      "exact_graph": 491,
+      "joint": 19,
+      "F1": 0.9925710112360128,
+      "fraction_correct_links": 0.75625,
+      "fraction_correct_pairs": 0.9527746975806451,
+      "med_relative_J_error": 0.0987592012419181,
+      "med_angle_error": 0.000989214846028763
+    },
+    "blur10": {
+      "exact_order": 753,
+      "exact_graph": 800,
+      "joint": 753,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9951612903225808,
+      "fraction_correct_pairs": 0.9997227822580644,
+      "med_relative_J_error": 0.010972200849984268,
+      "med_angle_error": 0.003824111831145255
+    },
+    "blur30": {
+      "exact_order": 756,
+      "exact_graph": 800,
+      "joint": 756,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9951612903225808,
+      "fraction_correct_pairs": 0.9996648185483872,
+      "med_relative_J_error": 0.019944086326457333,
+      "med_angle_error": 0.011953458623476354
+    },
+    "unpaired": {
+      "exact_order": 0,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.3671758110158464,
+      "fraction_correct_links": 0.03116935483870967,
+      "fraction_correct_pairs": 0.4971471774193549,
+      "med_relative_J_error": 2.4290226005467903,
+      "med_angle_error": 0.9778621147636875
+    },
+    "traced": {
+      "exact_order": 0,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.37500673032397175,
+      "fraction_correct_links": 0.03096774193548387,
+      "fraction_correct_pairs": 0.5022303427419356,
+      "med_relative_J_error": 2.8124112109302954,
+      "med_angle_error": 0.33614411981739
+    },
+    "replay": {
+      "count": 800,
+      "exact_order": 799,
+      "joint": 799,
+      "improved": 44,
+      "worse": 0,
+      "all_pairs_graph": 1.0,
+      "median_F_across_ticks": [
+        0.990187787790289,
+        0.9939848890001356,
+        0.9971020439757408,
+        0.9983937084811578,
+        0.9990797401239249
+      ],
+      "mean_F_across_ticks": [
+        0.947376606880759,
+        0.993716123191278,
+        0.9969793208500104,
+        0.9982867500068461,
+        0.999028514154646
+      ],
+      "end_F": [
+        0.23803714481597762,
+        0.9858456874913267,
+        0.9932536623759037,
+        0.9961977733432628,
+        0.9978434772180387
+      ],
+      "worst_F_across_ticks": [
+        0.23803714481597762,
+        0.9858456874913267,
+        0.9932536623759037,
+        0.9961977733432628,
+        0.9978434772180387
+      ],
+      "mean_base_F": [
+        0.7420937441719356,
+        0.9522997058186876,
+        0.9969429140451622,
+        0.9982867500068461,
+        0.999028514154646
+      ],
+      "no_sort_error_end_F": [
+        0.9762980624145653,
+        0.9859082881908886,
+        0.9932536623759037,
+        0.9961977733432628,
+        0.9978434772180387
+      ],
+      "joint_and_meanF90": 799,
+      "joint_and_minF90": 799,
+      "max_normalization_error": 9.836575998178887e-14
+    }
+  },
+  "16": {
+    "full": {
+      "exact_order": 494,
+      "exact_graph": 512,
+      "joint": 494,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9972908266129032,
+      "fraction_correct_pairs": 0.999818863407258,
+      "med_relative_J_error": 0.008988004124128687,
+      "med_angle_error": 5.73145403284514e-05
+    },
+    "one": {
+      "exact_order": 247,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.0003516321301247772,
+      "fraction_correct_links": 0.9332787298387097,
+      "fraction_correct_pairs": 0.9918016003024195,
+      "med_relative_J_error": 1.0,
+      "med_angle_error": 0.0004748937983560797
+    },
+    "eight": {
+      "exact_order": 427,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.7668909640610856,
+      "fraction_correct_links": 0.9833039314516129,
+      "fraction_correct_pairs": 0.9986966040826613,
+      "med_relative_J_error": 0.6249106356806988,
+      "med_angle_error": 0.0001765750687742207
+    },
+    "32": {
+      "exact_order": 483,
+      "exact_graph": 512,
+      "joint": 483,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9949596774193549,
+      "fraction_correct_pairs": 0.9996337890625,
+      "med_relative_J_error": 0.01608729582695464,
+      "med_angle_error": 7.908599471953548e-05
+    },
+    "shots1000": {
+      "exact_order": 295,
+      "exact_graph": 512,
+      "joint": 295,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9498487903225806,
+      "fraction_correct_pairs": 0.9947942918346775,
+      "med_relative_J_error": 0.02854932770119794,
+      "med_angle_error": 0.000204138182325328
+    },
+    "shots100": {
+      "exact_order": 20,
+      "exact_graph": 392,
+      "joint": 15,
+      "F1": 0.9960736338185032,
+      "fraction_correct_links": 0.7493699596774193,
+      "fraction_correct_pairs": 0.9504630796370968,
+      "med_relative_J_error": 0.09280352898811894,
+      "med_angle_error": 0.001027649208131809
+    },
+    "blur10": {
+      "exact_order": 495,
+      "exact_graph": 512,
+      "joint": 495,
+      "F1": 1.0,
+      "fraction_correct_links": 0.996975806451613,
+      "fraction_correct_pairs": 0.9998228011592741,
+      "med_relative_J_error": 0.010627436967599296,
+      "med_angle_error": 0.003846102161826015
+    },
+    "blur30": {
+      "exact_order": 489,
+      "exact_graph": 512,
+      "joint": 489,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9965347782258065,
+      "fraction_correct_pairs": 0.9997716103830645,
+      "med_relative_J_error": 0.019126267173616443,
+      "med_angle_error": 0.011991751152957225
+    },
+    "unpaired": {
+      "exact_order": 0,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.4040126583299372,
+      "fraction_correct_links": 0.029737903225806446,
+      "fraction_correct_pairs": 0.4969364289314516,
+      "med_relative_J_error": 2.3082969537145424,
+      "med_angle_error": 0.9752927434193548
+    },
+    "traced": {
+      "exact_order": 0,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.4121912107574478,
+      "fraction_correct_links": 0.03181703629032258,
+      "fraction_correct_pairs": 0.5019413117439516,
+      "med_relative_J_error": 2.6577574330846847,
+      "med_angle_error": 0.3360171954118686
+    },
+    "replay": {
+      "count": 512,
+      "exact_order": 512,
+      "joint": 512,
+      "improved": 18,
+      "worse": 0,
+      "all_pairs_graph": 1.0,
+      "median_F_across_ticks": [
+        0.9940925165891594,
+        0.9961602624197655,
+        0.9975588107354474,
+        0.9985165207381514,
+        0.9990797401239249
+      ],
+      "mean_F_across_ticks": [
+        0.9938482490976348,
+        0.9959927586427743,
+        0.9974260765684562,
+        0.9984304493217857,
+        0.999028514154646
+      ],
+      "end_F": [
+        0.9864571554626224,
+        0.9910034562423847,
+        0.9942147891105004,
+        0.9964857173354097,
+        0.9978434772180387
+      ],
+      "worst_F_across_ticks": [
+        0.9864571554626224,
+        0.9910034562423847,
+        0.9942147891105004,
+        0.9964857173354097,
+        0.9978434772180387
+      ],
+      "mean_base_F": [
+        0.8396557612396343,
+        0.9952866225278991,
+        0.9974056173612545,
+        0.9984304493217857,
+        0.999028514154646
+      ],
+      "no_sort_error_end_F": [
+        0.9864571554626224,
+        0.9910034562423847,
+        0.9942147891105004,
+        0.9964857173354097,
+        0.9978434772180387
+      ],
+      "joint_and_meanF90": 512,
+      "joint_and_minF90": 512,
+      "max_normalization_error": 5.873079800267078e-14
+    }
+  },
+  "20": {
+    "full": {
+      "exact_order": 120,
+      "exact_graph": 128,
+      "joint": 120,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9954637096774194,
+      "fraction_correct_pairs": 0.9997637348790323,
+      "med_relative_J_error": 0.009678733844993556,
+      "med_angle_error": 5.3288685079727616e-05
+    },
+    "one": {
+      "exact_order": 67,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.0,
+      "fraction_correct_links": 0.9367439516129032,
+      "fraction_correct_pairs": 0.9913369455645161,
+      "med_relative_J_error": 1.0,
+      "med_angle_error": 0.0003996757282114932
+    },
+    "eight": {
+      "exact_order": 103,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.7184912862643149,
+      "fraction_correct_links": 0.9838709677419355,
+      "fraction_correct_pairs": 0.9987871723790323,
+      "med_relative_J_error": 0.7147184299561405,
+      "med_angle_error": 0.00015405762865387806
+    },
+    "32": {
+      "exact_order": 113,
+      "exact_graph": 128,
+      "joint": 113,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9906754032258065,
+      "fraction_correct_pairs": 0.999385710685484,
+      "med_relative_J_error": 0.01944739855887875,
+      "med_angle_error": 7.962552156379199e-05
+    },
+    "shots1000": {
+      "exact_order": 71,
+      "exact_graph": 128,
+      "joint": 71,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9455645161290323,
+      "fraction_correct_pairs": 0.9950069304435484,
+      "med_relative_J_error": 0.03002322936498953,
+      "med_angle_error": 0.00016583460064611977
+    },
+    "shots100": {
+      "exact_order": 6,
+      "exact_graph": 74,
+      "joint": 3,
+      "F1": 0.9925423804522517,
+      "fraction_correct_links": 0.758820564516129,
+      "fraction_correct_pairs": 0.9549678679435485,
+      "med_relative_J_error": 0.10315338709957986,
+      "med_angle_error": 0.0009066212501702697
+    },
+    "blur10": {
+      "exact_order": 115,
+      "exact_graph": 128,
+      "joint": 115,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9929435483870968,
+      "fraction_correct_pairs": 0.9996219758064516,
+      "med_relative_J_error": 0.011019668606819012,
+      "med_angle_error": 0.0037749650609541496
+    },
+    "blur30": {
+      "exact_order": 123,
+      "exact_graph": 128,
+      "joint": 123,
+      "F1": 1.0,
+      "fraction_correct_links": 0.996975806451613,
+      "fraction_correct_pairs": 0.9998582409274194,
+      "med_relative_J_error": 0.020110675184717725,
+      "med_angle_error": 0.011938086683720761
+    },
+    "unpaired": {
+      "exact_order": 0,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.3373814560370102,
+      "fraction_correct_links": 0.03452620967741935,
+      "fraction_correct_pairs": 0.49785786290322587,
+      "med_relative_J_error": 2.641888450800851,
+      "med_angle_error": 0.9929922319217557
+    },
+    "traced": {
+      "exact_order": 0,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.3461283842591374,
+      "fraction_correct_links": 0.029737903225806446,
+      "fraction_correct_pairs": 0.508237777217742,
+      "med_relative_J_error": 2.9738409296246786,
+      "med_angle_error": 0.33299932878105915
+    },
+    "replay": {
+      "count": 128,
+      "exact_order": 127,
+      "joint": 127,
+      "improved": 7,
+      "worse": 0,
+      "all_pairs_graph": 1.0,
+      "median_F_across_ticks": [
+        0.9919776030872635,
+        0.9948878882000387,
+        0.9965513737008763,
+        0.9977428933075907,
+        0.9982979962006389
+      ],
+      "mean_F_across_ticks": [
+        0.947376606880759,
+        0.9946156937345626,
+        0.9963750072962911,
+        0.9976309431665566,
+        0.9981738468339024
+      ],
+      "end_F": [
+        0.23803714481597762,
+        0.9878986740602321,
+        0.9918799235487531,
+        0.99471658582461,
+        0.9958311085518823
+      ],
+      "worst_F_across_ticks": [
+        0.23803714481597762,
+        0.9878986740602321,
+        0.9918799235487531,
+        0.99471658582461,
+        0.9958311085518823
+      ],
+      "mean_base_F": [
+        0.857618277120111,
+        0.9498285520108984,
+        0.9963144654053899,
+        0.9976309431665566,
+        0.9981738468339024
+      ],
+      "no_sort_error_end_F": [
+        0.9784060828042868,
+        0.9878986740602321,
+        0.9918799235487531,
+        0.99471658582461,
+        0.9958311085518823
+      ],
+      "joint_and_meanF90": 127,
+      "joint_and_minF90": 127,
+      "max_normalization_error": 7.616129948928574e-14
+    }
+  },
+  "25": {
+    "full": {
+      "exact_order": 111,
+      "exact_graph": 128,
+      "joint": 111,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9856350806451613,
+      "fraction_correct_pairs": 0.9989446824596774,
+      "med_relative_J_error": 0.010254180168351588,
+      "med_angle_error": 5.397503510878865e-05
+    },
+    "one": {
+      "exact_order": 68,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.0,
+      "fraction_correct_links": 0.926663306451613,
+      "fraction_correct_pairs": 0.9919512348790323,
+      "med_relative_J_error": 1.0,
+      "med_angle_error": 0.0004234604398678232
+    },
+    "eight": {
+      "exact_order": 99,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.6308702417082007,
+      "fraction_correct_links": 0.9722782258064516,
+      "fraction_correct_pairs": 0.997590095766129,
+      "med_relative_J_error": 0.7994340350331766,
+      "med_angle_error": 0.0001655482961718524
+    },
+    "32": {
+      "exact_order": 110,
+      "exact_graph": 128,
+      "joint": 110,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9848790322580645,
+      "fraction_correct_pairs": 0.9991021925403225,
+      "med_relative_J_error": 0.02610819828528683,
+      "med_angle_error": 7.5697585338097e-05
+    },
+    "shots1000": {
+      "exact_order": 78,
+      "exact_graph": 128,
+      "joint": 78,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9412802419354838,
+      "fraction_correct_pairs": 0.9927072832661291,
+      "med_relative_J_error": 0.03208367583178694,
+      "med_angle_error": 0.00016393081852691949
+    },
+    "shots100": {
+      "exact_order": 8,
+      "exact_graph": 21,
+      "joint": 1,
+      "F1": 0.982182993679901,
+      "fraction_correct_links": 0.7694052419354839,
+      "fraction_correct_pairs": 0.9573620211693548,
+      "med_relative_J_error": 0.11567282359752282,
+      "med_angle_error": 0.0009153379384731902
+    },
+    "blur10": {
+      "exact_order": 111,
+      "exact_graph": 128,
+      "joint": 111,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9889112903225806,
+      "fraction_correct_pairs": 0.9993542086693548,
+      "med_relative_J_error": 0.011791042038990278,
+      "med_angle_error": 0.0037786212232895633
+    },
+    "blur30": {
+      "exact_order": 113,
+      "exact_graph": 128,
+      "joint": 113,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9873991935483871,
+      "fraction_correct_pairs": 0.9989761844758065,
+      "med_relative_J_error": 0.021166286628324135,
+      "med_angle_error": 0.011810918908949614
+    },
+    "unpaired": {
+      "exact_order": 0,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.27642700784762386,
+      "fraction_correct_links": 0.03452620967741935,
+      "fraction_correct_pairs": 0.4970230594758065,
+      "med_relative_J_error": 3.013032892388801,
+      "med_angle_error": 0.9732146296453845
+    },
+    "traced": {
+      "exact_order": 0,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.2823983181351249,
+      "fraction_correct_links": 0.02696572580645161,
+      "fraction_correct_pairs": 0.5006930443548387,
+      "med_relative_J_error": 3.3937585972367375,
+      "med_angle_error": 0.34023223930109847
+    },
+    "replay": {
+      "count": 128,
+      "exact_order": 128,
+      "joint": 128,
+      "improved": 17,
+      "worse": 0,
+      "all_pairs_graph": 1.0,
+      "median_F_across_ticks": [
+        0.99076201524772,
+        0.9927270026606052,
+        0.9950135872789707,
+        0.9970101996256874,
+        0.9973277287617935
+      ],
+      "mean_F_across_ticks": [
+        0.9904521240343348,
+        0.9925073443435898,
+        0.9946779456988353,
+        0.9968668106330292,
+        0.9971266764645301
+      ],
+      "end_F": [
+        0.9791469267566263,
+        0.9833372140351746,
+        0.9881356745581185,
+        0.9930697874943679,
+        0.9937089026084064
+      ],
+      "worst_F_across_ticks": [
+        0.9791469267566263,
+        0.9833372140351746,
+        0.9881356745581185,
+        0.9930697874943679,
+        0.9937089026084064
+      ],
+      "mean_base_F": [
+        0.7420937441719356,
+        0.8802748057223617,
+        0.9945701281960442,
+        0.9968668106330292,
+        0.9971266764645301
+      ],
+      "no_sort_error_end_F": [
+        0.9791469267566263,
+        0.9833372140351746,
+        0.9881356745581185,
+        0.9930697874943679,
+        0.9937089026084064
+      ],
+      "joint_and_meanF90": 128,
+      "joint_and_minF90": 128,
+      "max_normalization_error": 9.203748874142548e-14
+    }
+  },
+  "27": {
+    "full": {
+      "exact_order": 30,
+      "exact_graph": 32,
+      "joint": 30,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9959677419354839,
+      "fraction_correct_pairs": 0.9998739919354839,
+      "med_relative_J_error": 0.010215865271101902,
+      "med_angle_error": 4.2828943985259715e-05
+    },
+    "one": {
+      "exact_order": 24,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.0,
+      "fraction_correct_links": 0.9758064516129032,
+      "fraction_correct_pairs": 0.9976058467741936,
+      "med_relative_J_error": 1.0,
+      "med_angle_error": 0.00030985694523710805
+    },
+    "eight": {
+      "exact_order": 30,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.5948087149270598,
+      "fraction_correct_links": 0.9959677419354839,
+      "fraction_correct_pairs": 0.9996849798387097,
+      "med_relative_J_error": 0.8241534166495602,
+      "med_angle_error": 9.973764269638474e-05
+    },
+    "32": {
+      "exact_order": 31,
+      "exact_graph": 32,
+      "joint": 31,
+      "F1": 1.0,
+      "fraction_correct_links": 0.997983870967742,
+      "fraction_correct_pairs": 0.999936995967742,
+      "med_relative_J_error": 0.02956875810045899,
+      "med_angle_error": 3.560310510380971e-05
+    },
+    "shots1000": {
+      "exact_order": 20,
+      "exact_graph": 32,
+      "joint": 20,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9627016129032258,
+      "fraction_correct_pairs": 0.9968497983870968,
+      "med_relative_J_error": 0.032962356010582325,
+      "med_angle_error": 0.00015062804818918862
+    },
+    "shots100": {
+      "exact_order": 3,
+      "exact_graph": 4,
+      "joint": 0,
+      "F1": 0.9781956432756539,
+      "fraction_correct_links": 0.8034274193548387,
+      "fraction_correct_pairs": 0.9626386088709677,
+      "med_relative_J_error": 0.1209213653661551,
+      "med_angle_error": 0.0009987276016190233
+    },
+    "blur10": {
+      "exact_order": 32,
+      "exact_graph": 32,
+      "joint": 32,
+      "F1": 1.0,
+      "fraction_correct_links": 1.0,
+      "fraction_correct_pairs": 1.0,
+      "med_relative_J_error": 0.01169139544708115,
+      "med_angle_error": 0.003617215144613495
+    },
+    "blur30": {
+      "exact_order": 31,
+      "exact_graph": 32,
+      "joint": 31,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9969758064516129,
+      "fraction_correct_pairs": 0.999936995967742,
+      "med_relative_J_error": 0.021064724455434385,
+      "med_angle_error": 0.011143274774754575
+    },
+    "unpaired": {
+      "exact_order": 0,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.25995888657862865,
+      "fraction_correct_links": 0.027217741935483868,
+      "fraction_correct_pairs": 0.4981728830645161,
+      "med_relative_J_error": 3.1813264292007823,
+      "med_angle_error": 0.9726690737940729
+    },
+    "traced": {
+      "exact_order": 0,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.2660020764030808,
+      "fraction_correct_links": 0.03830645161290322,
+      "fraction_correct_pairs": 0.48897429435483875,
+      "med_relative_J_error": 3.5599950359927677,
+      "med_angle_error": 0.318364886039528
+    },
+    "replay": {
+      "count": 32,
+      "exact_order": 32,
+      "joint": 32,
+      "improved": 2,
+      "worse": 0,
+      "all_pairs_graph": 1.0,
+      "median_F_across_ticks": [
+        0.990187787790289,
+        0.9913478726887743,
+        0.9947148139246612,
+        0.9963775717081217,
+        0.9970111318601297
+      ],
+      "mean_F_across_ticks": [
+        0.9895675836143902,
+        0.99071464464078,
+        0.9944891902889386,
+        0.9961416722051321,
+        0.996858311085191
+      ],
+      "end_F": [
+        0.9762980624145653,
+        0.9788732710406964,
+        0.9872143370090096,
+        0.9912652099801493,
+        0.9930534891779984
+      ],
+      "worst_F_across_ticks": [
+        0.9762980624145653,
+        0.9788732710406964,
+        0.9872143370090096,
+        0.9912652099801493,
+        0.9930534891779984
+      ],
+      "mean_base_F": [
+        0.9348619174087064,
+        0.9684440845220598,
+        0.994352693661342,
+        0.99605671587375,
+        0.9961565343618696
+      ],
+      "no_sort_error_end_F": [
+        0.9762980624145653,
+        0.9788732710406964,
+        0.9872143370090096,
+        0.9912652099801493,
+        0.9930534891779984
+      ],
+      "joint_and_meanF90": 32,
+      "joint_and_minF90": 32,
+      "max_normalization_error": 9.836575998178887e-14
+    }
+  },
+  "kind0": {
+    "full": {
+      "exact_order": 399,
+      "exact_graph": 400,
+      "joint": 399,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9998387096774194,
+      "fraction_correct_pairs": 0.9999899193548387,
+      "med_relative_J_error": 0.009421138452406783,
+      "med_angle_error": 5.397671285439776e-05
+    },
+    "one": {
+      "exact_order": 320,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.00015151515151515152,
+      "fraction_correct_links": 0.9830645161290323,
+      "fraction_correct_pairs": 0.9983618951612903,
+      "med_relative_J_error": 1.0,
+      "med_angle_error": 0.0004214608212703974
+    },
+    "eight": {
+      "exact_order": 394,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.730287830911689,
+      "fraction_correct_links": 0.9987903225806452,
+      "fraction_correct_pairs": 0.999914314516129,
+      "med_relative_J_error": 0.6583520757422149,
+      "med_angle_error": 0.00017286942141211958
+    },
+    "32": {
+      "exact_order": 400,
+      "exact_graph": 400,
+      "joint": 400,
+      "F1": 1.0,
+      "fraction_correct_links": 1.0,
+      "fraction_correct_pairs": 1.0,
+      "med_relative_J_error": 0.01765521911039594,
+      "med_angle_error": 7.618691714426917e-05
+    },
+    "shots1000": {
+      "exact_order": 353,
+      "exact_graph": 400,
+      "joint": 353,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9908064516129034,
+      "fraction_correct_pairs": 0.9992842741935485,
+      "med_relative_J_error": 0.029709232142254113,
+      "med_angle_error": 0.00018053375056267806
+    },
+    "shots100": {
+      "exact_order": 37,
+      "exact_graph": 245,
+      "joint": 19,
+      "F1": 0.9928682411112658,
+      "fraction_correct_links": 0.8382258064516128,
+      "fraction_correct_pairs": 0.9738054435483872,
+      "med_relative_J_error": 0.09921204496670338,
+      "med_angle_error": 0.0010281196264523007
+    },
+    "blur10": {
+      "exact_order": 399,
+      "exact_graph": 400,
+      "joint": 399,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9998387096774194,
+      "fraction_correct_pairs": 0.9999949596774194,
+      "med_relative_J_error": 0.011048338140332327,
+      "med_angle_error": 0.0037212795163083234
+    },
+    "blur30": {
+      "exact_order": 400,
+      "exact_graph": 400,
+      "joint": 400,
+      "F1": 1.0,
+      "fraction_correct_links": 1.0,
+      "fraction_correct_pairs": 1.0,
+      "med_relative_J_error": 0.020119780569003577,
+      "med_angle_error": 0.011705208728253647
+    },
+    "unpaired": {
+      "exact_order": 0,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.3683107194539885,
+      "fraction_correct_links": 0.03032258064516129,
+      "fraction_correct_pairs": 0.49938004032258065,
+      "med_relative_J_error": 2.4391812200217986,
+      "med_angle_error": 0.9756098457675035
+    },
+    "traced": {
+      "exact_order": 0,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.3753795863225481,
+      "fraction_correct_links": 0.03137096774193548,
+      "fraction_correct_pairs": 0.49989919354838713,
+      "med_relative_J_error": 2.806475316682058,
+      "med_angle_error": 0.3347553748987981
+    },
+    "replay": {
+      "count": 400,
+      "exact_order": 400,
+      "joint": 400,
+      "improved": 1,
+      "worse": 0,
+      "all_pairs_graph": 1.0,
+      "median_F_across_ticks": [
+        0.990187787790289,
+        0.9939706149624316,
+        0.9970692876765693,
+        0.9983082719952684,
+        0.9988071585419966
+      ],
+      "mean_F_across_ticks": [
+        0.9895675836143902,
+        0.9935055709108535,
+        0.9968460984390319,
+        0.9981808069720162,
+        0.998678593698725
+      ],
+      "end_F": [
+        0.9762980624145653,
+        0.9854333641208458,
+        0.99292461117855,
+        0.99595413585269,
+        0.997002252912055
+      ],
+      "worst_F_across_ticks": [
+        0.9762980624145653,
+        0.9854333641208458,
+        0.99292461117855,
+        0.99595413585269,
+        0.997002252912055
+      ],
+      "mean_base_F": [
+        0.9280515967405496,
+        0.9934479439362995,
+        0.9968220762076148,
+        0.9981808069720162,
+        0.998678593698725
+      ],
+      "no_sort_error_end_F": [
+        0.9762980624145653,
+        0.9854333641208458,
+        0.99292461117855,
+        0.99595413585269,
+        0.997002252912055
+      ],
+      "joint_and_meanF90": 400,
+      "joint_and_minF90": 400,
+      "max_normalization_error": 9.514611321037592e-14
+    }
+  },
+  "kind1": {
+    "full": {
+      "exact_order": 356,
+      "exact_graph": 400,
+      "joint": 356,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9903225806451613,
+      "fraction_correct_pairs": 0.9993548387096775,
+      "med_relative_J_error": 0.009342272588129055,
+      "med_angle_error": 5.6892969817534667e-05
+    },
+    "one": {
+      "exact_order": 86,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.00029857397504456327,
+      "fraction_correct_links": 0.8858870967741936,
+      "fraction_correct_pairs": 0.9856048387096774,
+      "med_relative_J_error": 1.0,
+      "med_angle_error": 0.0004983013822600912
+    },
+    "eight": {
+      "exact_order": 265,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.7307129892318703,
+      "fraction_correct_links": 0.9654838709677419,
+      "fraction_correct_pairs": 0.9972328629032259,
+      "med_relative_J_error": 0.6637238550022391,
+      "med_angle_error": 0.00016191789224298536
+    },
+    "32": {
+      "exact_order": 337,
+      "exact_graph": 400,
+      "joint": 337,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9855645161290323,
+      "fraction_correct_pairs": 0.9990423387096774,
+      "med_relative_J_error": 0.017569268501793783,
+      "med_angle_error": 7.588371015013196e-05
+    },
+    "shots1000": {
+      "exact_order": 111,
+      "exact_graph": 400,
+      "joint": 111,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9058064516129031,
+      "fraction_correct_pairs": 0.9898689516129032,
+      "med_relative_J_error": 0.0296790377548512,
+      "med_angle_error": 0.00019851029830508793
+    },
+    "shots100": {
+      "exact_order": 0,
+      "exact_graph": 246,
+      "joint": 0,
+      "F1": 0.9922737813607596,
+      "fraction_correct_links": 0.6742741935483871,
+      "fraction_correct_pairs": 0.9317439516129034,
+      "med_relative_J_error": 0.09791285163197068,
+      "med_angle_error": 0.000941198553675332
+    },
+    "blur10": {
+      "exact_order": 354,
+      "exact_graph": 400,
+      "joint": 354,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9904838709677419,
+      "fraction_correct_pairs": 0.9994506048387097,
+      "med_relative_J_error": 0.010890006175320401,
+      "med_angle_error": 0.0039008606360087517
+    },
+    "blur30": {
+      "exact_order": 356,
+      "exact_graph": 400,
+      "joint": 356,
+      "F1": 1.0,
+      "fraction_correct_links": 0.9903225806451613,
+      "fraction_correct_pairs": 0.9993296370967742,
+      "med_relative_J_error": 0.019628587897867138,
+      "med_angle_error": 0.01215211251002185
+    },
+    "unpaired": {
+      "exact_order": 0,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.3660409025777042,
+      "fraction_correct_links": 0.03201612903225806,
+      "fraction_correct_pairs": 0.494914314516129,
+      "med_relative_J_error": 2.405375173975047,
+      "med_angle_error": 0.9801022203841059
+    },
+    "traced": {
+      "exact_order": 0,
+      "exact_graph": 0,
+      "joint": 0,
+      "F1": 0.3746338743253954,
+      "fraction_correct_links": 0.030564516129032257,
+      "fraction_correct_pairs": 0.5045614919354838,
+      "med_relative_J_error": 2.8165974941887937,
+      "med_angle_error": 0.33673638690465896
+    },
+    "replay": {
+      "count": 400,
+      "exact_order": 399,
+      "joint": 399,
+      "improved": 43,
+      "worse": 0,
+      "all_pairs_graph": 1.0,
+      "median_F_across_ticks": [
+        0.99076201524772,
+        0.9940311992611075,
+        0.9972072259946084,
+        0.9984460839088967,
+        0.9990797401239249
+      ],
+      "mean_F_across_ticks": [
+        0.947376606880759,
+        0.9938444631767613,
+        0.9970539156246883,
+        0.9983724422744902,
+        0.999028514154646
+      ],
+      "end_F": [
+        0.23803714481597762,
+        0.9867761064450923,
+        0.9934374423893948,
+        0.9964540832120041,
+        0.9978434772180387
+      ],
+      "worst_F_across_ticks": [
+        0.23803714481597762,
+        0.9867761064450923,
+        0.9934374423893948,
+        0.9964540832120041,
+        0.9978434772180387
+      ],
+      "mean_base_F": [
+        0.7420937441719356,
+        0.9173024181808158,
+        0.9970376661841083,
+        0.9983724422744902,
+        0.999028514154646
+      ],
+      "no_sort_error_end_F": [
+        0.9791469267566263,
+        0.9867761064450923,
+        0.9934374423893948,
+        0.9964540832120041,
+        0.9978434772180387
+      ],
+      "joint_and_meanF90": 399,
+      "joint_and_minF90": 399,
+      "max_normalization_error": 9.836575998178887e-14
+    }
+  }
+}

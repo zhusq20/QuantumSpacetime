@@ -1,0 +1,44 @@
+Interval length 6
+  f=0.24  path=0.026776748  complete=0.039608302  strongest exact=True
+  f=0.35  path=0.027886307  complete=0.042516655  strongest exact=True
+  f=0.44  path=0.028403181  complete=0.043759701  strongest exact=True
+  f=0.50  path=0.028504728  complete=0.043997768  strongest exact=True
+  f=0.62  path=0.028104399  complete=0.043047911  strongest exact=True
+  connected 26704
+   0.24 valid, better, tied incl. truth, scale-only zeros: 26704 0 1 1
+   0.35 valid, better, tied incl. truth, scale-only zeros: 26704 0 1 1
+   0.44 valid, better, tied incl. truth, scale-only zeros: 26704 0 1 1
+   0.5 valid, better, tied incl. truth, scale-only zeros: 16684 0 1 1
+   0.62 valid, better, tied incl. truth, scale-only zeros: 26704 0 1 1
+Interval length 7
+  f=0.24  path=0.023035223  complete=0.038113128  strongest exact=True
+  f=0.35  path=0.023948316  complete=0.041087805  strongest exact=True
+  f=0.44  path=0.024379354  complete=0.042347400  strongest exact=True
+  f=0.50  path=0.024464327  complete=0.042587801  strongest exact=True
+  f=0.62  path=0.024129866  complete=0.041627026  strongest exact=True
+thermal-open 7 unit hopping, beta=2, mu=0
+  real graph=0.0108586568745  complete=0.0122552053753  strongest exact=False
+  physical  commutator norm=2.077018366e-15  relative drift at t=1=1.270965676e-15
+  fit on real graph  commutator norm=0.100532995  relative drift at t=1=0.05492466881
+  fit on complete  commutator norm=0.08162859332  relative drift at t=1=0.04489520569
+thermal-ring 7 unit hopping, beta=2, mu=0
+  real graph=9.14114553428e-05  complete=3.38963670212e-32  strongest exact=True
+  physical  commutator norm=1.291529297e-15  relative drift at t=1=5.029206785e-16
+  fit on real graph  commutator norm=6.545127997e-16  relative drift at t=1=1.001817516e-15
+  fit on complete  commutator norm=8.013295936e-16  relative drift at t=1=1.550222451e-15
+  max absolute entry error of h*(complete) vs -A/sqrt(2) 1.1963605714330884e-15
+  connected 1866256
+   0.24 valid, better, tied incl. truth, scale-only zeros: 1866256 0 1 1
+   0.35 valid, better, tied incl. truth, scale-only zeros: 1866256 0 1 1
+   0.44 valid, better, tied incl. truth, scale-only zeros: 1866256 0 1 1
+   0.5 valid, better, tied incl. truth, scale-only zeros: 1100576 0 1 1
+   0.62 valid, better, tied incl. truth, scale-only zeros: 1866256 0 1 1
+   thermal-open-true-graph valid, better, tied incl. truth, scale-only zeros: 1100576 0 1 1
+   thermal-ring-true-graph valid, better, tied incl. truth, scale-only zeros: 1866256 57 2 1
+   thermal-ring-complete valid, better, tied incl. truth, scale-only zeros: 1866256 0 1 1
+thermal-ring 8 unit hopping, beta=2, mu=0
+  real graph=4.36144650264e-05  complete=1.64305898381e-31  strongest exact=True
+  physical  commutator norm=1.520455041e-15  relative drift at t=1=1.287066002e-15
+  fit on real graph  commutator norm=1.288075694e-15  relative drift at t=1=1.684499147e-15
+  fit on complete  commutator norm=1.06228974e-15  relative drift at t=1=9.446554269e-16
+  max absolute entry error of h*(complete) vs -A/sqrt(2) 2.223554776026706e-15

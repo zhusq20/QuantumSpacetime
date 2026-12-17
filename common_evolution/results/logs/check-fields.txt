@@ -1,0 +1,1 @@
+Local-field 16-spin signal error 7.791361360319882e-16
